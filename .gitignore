@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Foundry
+cache/
+out/
+broadcast/
+
+# Environment
+.env
+.env.local
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

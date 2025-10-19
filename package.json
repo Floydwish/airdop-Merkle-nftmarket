@@ -1,0 +1,27 @@
+{
+  "name": "airdrop-merkle-nft",
+  "version": "1.0.0",
+  "description": "Airdrop NFT Market with Merkle Tree Whitelist",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate-merkle": "ts-node script/generateMerkleTree.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "merkletreejs": "^0.6.0",
+    "viem": "^2.38.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
