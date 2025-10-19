@@ -24,3 +24,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Reports (keep locally, don't push to GitHub)
+TEST_RESULTS.md
+FINAL_REPORT.md
